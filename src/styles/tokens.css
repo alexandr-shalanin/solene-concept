@@ -1,0 +1,78 @@
+/**
+ * Solene — design tokens
+ *
+ * Tailwind v4 reads `@theme` at build time and simultaneously:
+ *  - exposes every token as a CSS custom property on :root
+ *  - generates matching utilities (bg-bg-page, text-text-primary, rounded-card, …)
+ *
+ * Use tokens in future sections instead of hard-coded values.
+ */
+
+@theme static {
+  /* ------------------------------------------------------------------
+   * Surfaces — the light base that covers ~75% of the site
+   * ------------------------------------------------------------------ */
+  --color-bg-page: #faf9f6; /* warm airy white */
+  --color-bg-surface: #ffffff; /* clean white card */
+  --color-bg-subtle: #f2f1ec; /* soft stone, secondary cards & footer */
+  --color-border-subtle: rgba(20, 22, 20, 0.08);
+
+  /* ------------------------------------------------------------------
+   * Dark contrast — dark island & dark buttons
+   * ------------------------------------------------------------------ */
+  --color-bg-dark: #121312; /* warm deep charcoal, never sterile black */
+  --color-bg-dark-elevated: #1b1d1b;
+  --color-border-dark: rgba(255, 255, 255, 0.12);
+
+  /* ------------------------------------------------------------------
+   * Text
+   * ------------------------------------------------------------------ */
+  --color-text-primary: #161816;
+  --color-text-secondary: #5c605c;
+  --color-text-muted: #939792;
+  --color-text-inverse: #faf9f6;
+  --color-text-inverse-muted: rgba(250, 249, 246, 0.68);
+
+  /* ------------------------------------------------------------------
+   * Accent — fresh living lime, max ~10% of the surface area
+   * ------------------------------------------------------------------ */
+  --color-accent: #c9f23d;
+  --color-accent-hover: #d6f862;
+  --color-accent-soft: #ecf8be;
+  --color-accent-ink: #141712; /* text on a lime button */
+
+  /* ------------------------------------------------------------------
+   * Typography
+   * Huninn ships with a single weight (400). Never apply bold/semibold.
+   * ------------------------------------------------------------------ */
+  --font-accent: 'Huninn', sans-serif;
+  --font-sans:
+    'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI',
+    sans-serif;
+
+  /* ------------------------------------------------------------------
+   * Radii
+   * ------------------------------------------------------------------ */
+  --radius-card: 24px;
+  --radius-island: 32px;
+  --radius-pill: 9999px;
+
+  /* ------------------------------------------------------------------
+   * Shadows
+   * ------------------------------------------------------------------ */
+  --shadow-soft: 0 20px 50px -20px rgba(22, 24, 22, 0.08);
+}
+
+/* Display type for the accent family. Weight is locked to 400. */
+.font-accent-display {
+  font-family: var(--font-accent);
+  font-weight: 400;
+  letter-spacing: -0.02em;
+  line-height: 1.08;
+}
+
+/* Stable numerals for stats, prices and rhythm strips. */
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: 'tnum' 1;
+}

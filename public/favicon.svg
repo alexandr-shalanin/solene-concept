@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32" role="img" aria-label="Solene">
+  <rect width="32" height="32" rx="9" fill="#121312" />
+  <g fill="#C9F23D" transform="translate(16 16) scale(0.92) translate(-12 -12)">
+    <path d="M12 12C9.6 9.7 9.6 5 12 2c2.4 3 2.4 7.7 0 10Z" />
+    <path d="M12 12C9.6 9.7 9.6 5 12 2c2.4 3 2.4 7.7 0 10Z" transform="rotate(90 12 12)" />
+    <path d="M12 12C9.6 9.7 9.6 5 12 2c2.4 3 2.4 7.7 0 10Z" transform="rotate(180 12 12)" />
+    <path d="M12 12C9.6 9.7 9.6 5 12 2c2.4 3 2.4 7.7 0 10Z" transform="rotate(270 12 12)" />
+  </g>
+</svg>
